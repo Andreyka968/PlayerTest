@@ -1,0 +1,6 @@
+[
+  { "name": "Known bugs", "matchedStatuses": ["failed"], "messageRegex": "BUG:.*" },
+  { "name": "Product defects", "matchedStatuses": ["failed"] },
+  { "name": "Infrastructure", "matchedStatuses": ["broken"] },
+  { "name": "Flaky", "matchedStatuses": ["failed","broken"], "traceRegex": ".*(?i)timeout|flaky.*" }
+]

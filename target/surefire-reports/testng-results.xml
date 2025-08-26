@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-25T19:27:59 EEST" name="Player API" finished-at="2025-08-25T19:28:01 EEST" duration-ms="1763">
+    <groups>
+    </groups>
+    <test started-at="2025-08-25T19:27:59 EEST" name="Controllers" finished-at="2025-08-25T19:28:01 EEST" duration-ms="1763">
+      <class name="com.example.PlayerControllerIT">
+        <test-method is-config="true" signature="setupBase()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:27:59 EEST" name="setupBase" finished-at="2025-08-25T19:27:59 EEST" duration-ms="204" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupBase -->
+        <test-method signature="create_negative_role_player_400()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:27:59 EEST" name="create_negative_role_player_400" finished-at="2025-08-25T19:28:00 EEST" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- create_negative_role_player_400 -->
+        <test-method signature="create_negative_editor_admin_403()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:27:59 EEST" name="create_negative_editor_admin_403" finished-at="2025-08-25T19:28:00 EEST" duration-ms="624" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- create_negative_editor_admin_403 -->
+        <test-method signature="create_bug_fieldsIgnored_in_response()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:27:59 EEST" name="create_bug_fieldsIgnored_in_response" finished-at="2025-08-25T19:28:00 EEST" duration-ms="902" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- create_bug_fieldsIgnored_in_response -->
+        <test-method signature="create_positive_supervisor_admin_200()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="create_positive_supervisor_admin_200" finished-at="2025-08-25T19:28:00 EEST" duration-ms="233" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- create_positive_supervisor_admin_200 -->
+        <test-method signature="delete_negative_editor_admin_403()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="delete_negative_editor_admin_403" finished-at="2025-08-25T19:28:00 EEST" duration-ms="341" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete_negative_editor_admin_403 -->
+        <test-method signature="delete_negative_invalid_id_4xx()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="delete_negative_invalid_id_4xx" finished-at="2025-08-25T19:28:00 EEST" duration-ms="105" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete_negative_invalid_id_4xx -->
+        <test-method signature="delete_positive_supervisor_204_and_absentAfter()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="delete_positive_supervisor_204_and_absentAfter" finished-at="2025-08-25T19:28:00 EEST" duration-ms="315" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete_positive_supervisor_204_and_absentAfter -->
+        <test-method signature="getAll_positive_200_and_has_list()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="getAll_positive_200_and_has_list" finished-at="2025-08-25T19:28:00 EEST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAll_positive_200_and_has_list -->
+        <test-method signature="getAll_negative_wrongMethod_405_or_4xx()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="getAll_negative_wrongMethod_405_or_4xx" finished-at="2025-08-25T19:28:00 EEST" duration-ms="108" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getAll_negative_wrongMethod_405_or_4xx -->
+        <test-method signature="getById_negative_invalidId_4xx()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="getById_negative_invalidId_4xx" finished-at="2025-08-25T19:28:00 EEST" duration-ms="100" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getById_negative_invalidId_4xx -->
+        <test-method signature="getById_positive_200()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="getById_positive_200" finished-at="2025-08-25T19:28:01 EEST" duration-ms="213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getById_positive_200 -->
+        <test-method signature="update_negative_editor_admin_403()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="update_negative_editor_admin_403" finished-at="2025-08-25T19:28:01 EEST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- update_negative_editor_admin_403 -->
+        <test-method signature="update_negative_invalid_id_4xx()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:00 EEST" name="update_negative_invalid_id_4xx" finished-at="2025-08-25T19:28:01 EEST" duration-ms="114" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- update_negative_invalid_id_4xx -->
+        <test-method signature="update_positive_supervisor_200()[pri:0, instance:com.example.PlayerControllerIT@4803b726]" started-at="2025-08-25T19:28:01 EEST" name="update_positive_supervisor_200" finished-at="2025-08-25T19:28:01 EEST" duration-ms="208" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- update_positive_supervisor_200 -->
+      </class> <!-- com.example.PlayerControllerIT -->
+    </test> <!-- Controllers -->
+  </suite> <!-- Player API -->
+</testng-results>

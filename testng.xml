@@ -1,0 +1,8 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Player API" parallel="methods" thread-count="3">
+  <test name="Controllers">
+    <classes>
+      <class name="com.example.PlayerControllerIT"/>
+    </classes>
+  </test>
+</suite>
